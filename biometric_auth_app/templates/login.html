@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<h2 style="margin-top:0;">Login with Biometrics</h2>
+
+<div class="status" id="loginStatus"></div>
+
+<input id="loginUsername" placeholder="username" autocomplete="username">
+
+<button onclick="startLogin()">Login</button>
+
+<p class="small">
+Tidak perlu password. Device kamu akan diminta verifikasi biometrik.
+</p>
+
+<p class="small"><a href="{{ url_for('reg_page') }}">No account? Register</a></p>
+<p class="small"><a href="{{ url_for('home') }}">⬅ Back to Home</a></p>
+{% endblock %}

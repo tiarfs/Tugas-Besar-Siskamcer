@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block body %}
+<h2 style="margin-top:0;">Register with Biometrics</h2>
+
+<div class="status" id="regStatus"></div>
+
+<input id="regUsername" placeholder="username (unique)" autocomplete="username">
+
+<button onclick="startRegister()">Register</button>
+
+<p class="small">
+Setelah klik Register, browser akan minta autentikasi biometrik (fingerprint / Windows Hello / Face / PIN).
+Akun langsung dibuat dan login.
+</p>
+
+<p class="small"><a href="{{ url_for('login_page') }}">Already have account? Login</a></p>
+<p class="small"><a href="{{ url_for('home') }}">⬅ Back to Home</a></p>
+{% endblock %}
